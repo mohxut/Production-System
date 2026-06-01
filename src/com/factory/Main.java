@@ -12,7 +12,6 @@ import javax.swing.SwingUtilities;
 public class Main {
     public Main() {
     }
-
     public static void main(String[] args) {
         String basePath = "C:/factory_data/";
         ProductLineRepository plRepo = new ProductLineRepository(basePath + "product_lines.csv");
